@@ -1,0 +1,9 @@
+.container .sub-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 150px;
+}
+.container .sub-container .content {
+  flex: 1; /* chiếm hết phần còn lại */
+}

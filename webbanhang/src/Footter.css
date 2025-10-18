@@ -1,0 +1,57 @@
+/* Footer container */
+
+.footer-container {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  color: white;
+  background-color: #111; /* fallback nếu ảnh chưa load */
+}
+
+/* background image */
+.footer-container img#image {
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: blur(2px) brightness(27%);
+}
+
+/* overlay text */
+.footer-text {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  box-sizing: border-box;
+}
+
+/* mỗi cột */
+.footer-text .col-md-3 {
+  flex: 1 1 250px; /* co giãn, min-width 250px */
+  margin: 10px;
+}
+
+/* ảnh trong sản phẩm gần đây */
+.imgf {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+}
+
+.imgf + p {
+  padding-left: 10px;
+  margin: 0;
+}
+
+/* responsive nhỏ hơn 768px */
+@media (max-width: 768px) {
+  .footer-text {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

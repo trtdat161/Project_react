@@ -1,0 +1,16 @@
+table {
+  position: absolute;
+}
+div.add {
+  width: 25%;
+  height: 30%;
+  text-align: center;
+  position: relative;
+  background: rgb(0, 0, 0);
+  opacity: 0.5;
+  color: white;
+  border-radius: 8px;
+  padding: 10px;
+  bottom: 170px;
+  margin: 0 auto;
+}
